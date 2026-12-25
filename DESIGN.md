@@ -169,11 +169,11 @@ Tailwind v4 writes each `@theme` shadow value as a static fallback into its comp
 
 ## 5. Components
 
-Buttons, cards, and modals share one grammar: a labeled rectangle, sharp corners, a 1px border in the surface's accent colour, and a glow that only appears on hover/active/selected, never at rest.
+Buttons, cards, and modals share one grammar: a labeled rectangle, sharp corners, a 1px border in the surface's accent colour, and a glow that usually appears only on hover/active/selected. The share button, the Atlas Jackpot banner and locked game cards also glow at rest.
 
 ### Buttons
 - **Shape:** square corners, 0px radius, always.
-- **Primary:** `border: 1px solid <accent>`, transparent/`void-bg` background, accent-coloured text, wrapped in literal brackets in copy (`[ PLAY ]`, `[ INSERT COIN ]`, `[ CLOSE ]`). On hover: background fills solid with the accent colour and text flips to near-black/void, plus the matching neon glow.
+- **Primary:** `border: 1px solid <accent>`, transparent/`void-bg` background, accent-coloured text, usually wrapped in literal brackets in copy (`[ PLAY ]`, `[ INSERT COIN ]`, `[ CLOSE ]`). On hover: background fills solid with the accent colour and text flips to near-black/void, plus the matching neon glow.
 - **Hover / Focus:** `hover:bg-<accent> hover:text-black hover:shadow-neon-<accent>`, `transition-* duration-200` on every interactive element for consistent timing.
 - **Active / Press (see The Tap-Flash Rule):** `active:scale-95` plus an accent-tinted `active:bg-*` fill. This is the primary feedback channel on mobile, not a hover afterthought. All interactive controls carry `touch-action: manipulation` to kill the 300ms mobile tap delay.
 - **Ghost / Cancel:** no border, muted gray text (`text-gray-600`), brightens to white on hover, `active:bg-white/10` on press. Use it only for "back out" actions (Cancel, dismiss), never for a primary action.

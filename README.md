@@ -26,7 +26,7 @@ Atlas Arcade combines a daily puzzle, an arcade-style game loop, and a quiz engi
 
 The CRT skin is the surface. Underneath is a quiz engine built on country and city data, with distance-based scoring. The retro styling sits on top of the geography content and does not replace it.
 
-The 11 mini-games offer two modes. **Daily Challenge** has streaks and account leaderboard rankings; in nine of the 11 games it uses a sequence seeded by UTC date, so everyone gets the same one. Stat Attack seeds only its opening deal, and Border Blitz uses live, unseeded questions. **Arcade** supports repeatable play while coins remain; each run spends one coin, which regenerates over time. The daily challenge stays limited, while extended play remains optional. Atlas Jackpot is a separate boss run, not a Daily Challenge.
+The 11 mini-games offer two modes. **Daily Challenge** has streaks and account leaderboard rankings; in nine of the 11 games it uses a sequence seeded by UTC date, so everyone gets the same one (per difficulty tier in Urban Legends). Stat Attack seeds only its opening deal, and Border Blitz uses live, unseeded questions. **Arcade** supports repeatable play while coins remain; each run spends one coin, which regenerates over time. The daily challenge stays limited, while extended play remains optional. Atlas Jackpot is a separate boss run, not a Daily Challenge.
 
 ## Problems worth solving
 
