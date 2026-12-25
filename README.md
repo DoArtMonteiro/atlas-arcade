@@ -8,7 +8,7 @@ Geography mini-games and a boss stage, in a retro arcade cabinet.
 
 ## Current data trust boundary
 
-As of 29/10/2026, the public `master` client writes balances and scores directly to Supabase. Draft [PR #1](https://github.com/WhiteBlindness/atlas-arcade/pull/1) proposes server-side protection, but it is not merged or deployed. The published leaderboard and balances therefore lack a server-validated trust boundary.
+As of 29/10/2026, the public `master` client writes balances and scores directly to Supabase. Draft [PR #1](https://github.com/DoArtMonteiro/atlas-arcade/pull/1) proposes server-side protection, but it is not merged or deployed. The published leaderboard and balances therefore lack a server-validated trust boundary.
 
 ## Results integrity
 
