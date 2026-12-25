@@ -69,7 +69,7 @@ components:
 
 **Creative North Star: "The Neon Atlas"**
 
-Atlas Arcade combines geography with a cabinet arcade: a dark CRT bezel lit by a single glowing map. The system runs on one wordmark colour (Signal Cyan) plus eleven equal-weight neon identities, one per mini-game. Every surface is dark by default (`#080810`), square corners are the default, and every button is a bracketed command (`[ PLAY ]`, `[ INSERT COIN ]`). Most emphasis uses accent `box-shadow` or `text-shadow`; the GeoRadar country-picker dropdown retains a black drop shadow. A small number of coin and game indicators use rounded shapes.
+Atlas Arcade combines geography with a cabinet arcade: a dark CRT bezel lit by a single glowing map. The system runs on one wordmark colour (Signal Cyan) plus eleven equal-weight neon identities, one per mini-game. Every surface is dark by default (`#080810`), square corners are the default, and some buttons use bracketed labels. Most emphasis uses accent `box-shadow` or `text-shadow`; the GeoRadar country-picker dropdown retains a black drop shadow. A small number of coin and game indicators use rounded shapes.
 
 The system explicitly rejects generic mobile hyper-casual: no bright rounded gradients, no cartoon mascots, no ad-shaped interstitials pretending to be content. Atlas Arcade is a cabinet you walk up to, not a gacha app that chases you. The motion design target is to avoid strobing. The repository does not include a photosensitivity safety assessment.
 
@@ -161,7 +161,7 @@ The design system uses borders and accent glows to express emphasis. One impleme
 ### Named Rules
 **The Glow-Not-Lift Rule.** Emphasis is expressed by brightening (glow) and by border colour, never by scale-up shadow or a simulated z-axis lift. A "raised" element in this system is brighter, not closer.
 
-**The No-Glow-In-Light Rule.** Neon glow only works on dark surfaces; against `#f4f3ec`, it appears as a muddy blur. Light mode removes the glow and uses a flat ink border for depth.
+**The No-Glow-In-Light Rule.** Neon glow only works on dark surfaces; against `#f4f3ec`, it appears as a muddy blur. Light mode removes the glow, except on `neonPulse` text, and uses a flat ink border for depth.
 
 Tailwind v4 writes each `@theme` shadow value as a static fallback into its compiled utility. Overriding `--shadow-neon-*` under `.light` therefore does not change `.shadow-neon-green`. The stylesheet disables the utility classes directly and separately overrides inline `box-shadow` styles, which class selectors cannot reach. The repository records approximately 20 such inline glows across win and loss overlays and badges.
 
