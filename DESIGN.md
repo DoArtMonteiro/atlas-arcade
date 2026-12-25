@@ -169,7 +169,7 @@ Tailwind v4 writes each `@theme` shadow value as a static fallback into its comp
 
 ## 5. Components
 
-Buttons, cards, and modals share one grammar: a labeled rectangle, sharp corners, a 1px border in the surface's accent colour, and a glow that usually appears only on hover/active/selected. The share button, the Atlas Jackpot banner and locked game cards also glow at rest.
+Buttons, cards, and modals share one grammar: a labeled rectangle, sharp corners, a 1px border in the surface's accent colour, and a glow that most often marks hover/active/selected. Some elements also glow at rest, such as modals and their main buttons, the share button, the Atlas Jackpot banner and locked game cards.
 
 ### Buttons
 - **Shape:** square corners, 0px radius, always.
